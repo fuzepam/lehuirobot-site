@@ -1,32 +1,16 @@
-# LHR ROBOT Website
+# 乐晖机器人官网
 
-Static bilingual website for `lehuirobot.com`.
+静态多页面官网，包含：
 
-## What Is Included
+- `index.html`：首页
+- `products.html`：四类机器人产品
+- `scenarios.html`：商场、影院、游乐园、潮玩零售场景
+- `about.html`：公司介绍、合作方式与联系方式
 
-- `index.html`: bilingual Chinese / English page.
-- `assets/styles.css`: responsive Figure-style black / white layout.
-- `assets/site.js`: language switch, mobile menu, and disabled placeholder social links.
-- `assets/uploaded/`: web assets created only from the user-uploaded images.
-- `assets/uploaded/application-motion.webp`: animated application-scene image generated from the uploaded images.
-- `assets/uploaded/videos/`: MP4 videos used for the hero, application motion section, and careers section.
-- `robots.txt`, `sitemap.xml`, and `CNAME`.
+本地预览：
 
-## Deploy
+```bash
+python3 -m http.server 4173
+```
 
-Upload all files in this folder to the website root for `lehuirobot.com`, then open:
-
-- `https://lehuirobot.com/`
-
-## Social Links
-
-The PDF and uploaded images do not include actual social account URLs. The social section currently reserves links for:
-
-- Douyin
-- Weibo
-- YouTube
-- Facebook
-- Instagram
-- X
-
-Before launch, replace the `href="#"` values on `.social-link` elements in `index.html` with the real account URLs.
+然后访问 `http://localhost:4173/`。
